@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 140 20% 98%;
+    --foreground: 200 25% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 25% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 25% 10%;
+
+    --primary: 152 60% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 145 30% 94%;
+    --secondary-foreground: 152 40% 25%;
+
+    --muted: 140 15% 95%;
+    --muted-foreground: 200 10% 45%;
+
+    --accent: 152 50% 90%;
+    --accent-foreground: 152 60% 30%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 15% 90%;
+    --input: 140 15% 88%;
+    --ring: 152 60% 42%;
+
+    --radius: 0.75rem;
+
+    --health-good: 152 60% 42%;
+    --health-moderate: 40 90% 50%;
+    --health-critical: 0 72% 55%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(152 60% 42%), hsl(170 60% 45%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(140 20% 97%));
+    --shadow-card: 0 1px 3px hsl(200 25% 10% / 0.06), 0 4px 16px hsl(200 25% 10% / 0.04);
+    --shadow-card-hover: 0 4px 12px hsl(200 25% 10% / 0.08), 0 8px 32px hsl(200 25% 10% / 0.06);
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
